@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>课程学习 · 英语学习乐园</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header small">
+    <a href="index.html" class="back-link">← 返回课程列表</a>
+    <h1 id="unitTitle">课程学习</h1>
+    <div class="unit-sub" id="unitSub"></div>
+    <div class="progress-wrap">
+      <div class="progress-track"><div class="progress-bar" id="progressBar"></div></div>
+      <span class="progress-text" id="progressText">已掌握 0/0</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h2>📖 重点词汇</h2>
+      <p class="hint">点击「发音 / 慢速 / 例句」听读音；学会后点「标记掌握」记录进度。</p>
+      <div class="word-list" id="wordList"></div>
+    </section>
+
+    <section class="section">
+      <h2>💬 短文 / 对话</h2>
+      <p class="hint">「全文朗读」依次朗读整段对话并高亮当前句；「跟读模式」可为每句录音；「显示翻译」查看中文。</p>
+      <div class="dialogue-area" id="dialogueArea"></div>
+    </section>
+
+    <section class="section">
+      <h2>🎤 发音练习</h2>
+      <p class="hint">「音节跟读」会逐音节朗读并高亮当前音节，最后整体读一遍；也可点「跟读」录自己的发音回放对比。</p>
+      <div class="practice-area" id="practiceArea"></div>
+    </section>
+
+    <section class="section">
+      <h2>📝 听写测试</h2>
+      <div class="test-controls">
+        <label class="test-mode"><input type="radio" name="testMode" value="spell" checked> 听音写词（隐藏英文）</label>
+        <label class="test-mode"><input type="radio" name="testMode" value="meaning"> 看词选义（隐藏中文）</label>
+        <button class="btn primary" id="startTest">开始测试</button>
+      </div>
+      <div class="test-area" id="testArea" hidden></div>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    initLessonPage();
+  </script>
+</body>
+</html>

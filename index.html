@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>英语学习乐园 · English Learning</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>📚 英语学习乐园</h1>
+    <p>选择你的课程，开始今天的学习吧！</p>
+  </header>
+
+  <main class="container">
+    <section class="course-grid" id="courseGrid"></section>
+  </main>
+
+  <footer class="site-footer">
+    <p>提示：发音练习使用浏览器自带语音，首次跟读需授权麦克风。</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    renderCourseGrid();
+  </script>
+</body>
+</html>
